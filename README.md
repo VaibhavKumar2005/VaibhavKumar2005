@@ -380,3 +380,47 @@ The statistics are automatically updated daily via GitHub Actions.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:a855f7,100:764ba2&height=120&section=footer" alt="Footer"/>
 
 </div>
+
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/about-light.svg" width="400" alt="About">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/repos-dark.svg">
+  <img src="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/repos-light.svg" width="400" alt="Top repos">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/downloads-dark.svg">
+  <img src="https://raw.githubusercontent.com/VaibhavKumar2005/VaibhavKumar2005/cards/downloads-light.svg" width="400" alt="Most downloaded">
+</picture>
+</p>
+<!-- cool-readme:end -->
