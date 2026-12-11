@@ -1,0 +1,22 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: VaibhavKumar2005
+show: [summary, languages, contributions, weekly, streaks, about, repos, downloads]
+count:
+  private: true
+  orgs: true
+look:
+  style: oled
+  color: github
+  background: none
+cards:
+  about:
+    headline: "Hi, I'm *Vaibhav*"
+    lines:
+      - "Hi, I'm *Vaibhav*"
+      - "CS (*AI & ML*) student building *backend* & *cloud-native* systems."
+      - "Preferring *self-hosted* and *open-source* stacks."
+    facts:
+      "OS": "Arch Linux (*Hyprland* / KDE 6)"
+      "Stack": "Python, C++, *Rust*, Go, Java"
+      "Data": "SQL, Postgres, Power BI"
+      "Infra": "Docker, K8s, Azure, GCP"
